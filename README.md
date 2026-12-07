@@ -72,3 +72,7 @@ explorer shell:startup
   measured on one laptop.
 
 Everything lives in [Program.cs](Program.cs).
+
+## License
+
+[MIT](LICENSE)
